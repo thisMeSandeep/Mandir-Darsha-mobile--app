@@ -1,9 +1,11 @@
-import { View, Text, ScrollView, TouchableOpacity } from 'react-native'
-import React from 'react'
 import { Ionicons } from '@expo/vector-icons';
-import temple1 from "../assets/images/temple1.jpg"
-import temple2 from "../assets/images/temple2.jpg"
 import { Image } from 'expo-image';
+import React from 'react';
+import { ScrollView, Text, TouchableOpacity, View } from 'react-native';
+import temple1 from "../assets/images/temple1.jpg";
+import temple2 from "../assets/images/temple2.jpg";
+import temple3 from "../assets/images/temple3.jpg";
+import temple4 from "../assets/images/temple4.jpg";
 
 
 const featuredTemples = [
@@ -19,6 +21,20 @@ const featuredTemples = [
         name: 'Meenakshi Temple',
         location: 'Madurai',
         image: temple2,
+        rating: 4.8,
+    },
+    {
+        id: 3,
+        name: 'Tirupati Temple',
+        location: 'Tirupati',
+        image: temple3,
+        rating: 4.7,
+    },
+    {
+        id: 4,
+        name: 'Jagannath Temple',
+        location: 'Puri',
+        image: temple4,
         rating: 4.8,
     },
 ];
