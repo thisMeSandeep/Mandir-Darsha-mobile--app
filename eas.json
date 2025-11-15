@@ -3,15 +3,20 @@
     "version": ">= 3.0.0"
   },
   "build": {
-    "preview": {
+    "development": {
       "android": {
-        "gradleCommand": ":app:assembleRelease",
-        "withoutCredentials": true
+        "buildType": "apk"
+      },
+      "env": {
+        "NODE_ENV": "production"
       }
     },
     "production": {
       "android": {
-        "gradleCommand": ":app:bundleRelease"
+        "buildType": "app-bundle"
+      },
+      "env": {
+        "NODE_ENV": "production"
       }
     }
   },

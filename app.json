@@ -17,7 +17,8 @@
         "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "jsEngine": "hermes"
     },
     "web": {
       "bundler": "metro",
@@ -39,6 +40,15 @@
     "experiments": {
       "typedRoutes": true
     },
-    "assetBundlePatterns": ["**/*"]
+    "assetBundlePatterns": [
+      "assets/images/**",
+      "assets/fonts/**"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1d11424f-3d8f-4256-9216-bd8ba36a733d"
+      }
+    }
   }
 }
